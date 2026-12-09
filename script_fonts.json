@@ -1,0 +1,1646 @@
+{
+ "Latin": [
+  {
+   "name": "Poppins",
+   "family": "Poppins",
+   "file": "Poppins-Regular.ttf"
+  },
+  {
+   "name": "Inter",
+   "family": "Inter",
+   "file": "Inter_opsz_wght_.ttf"
+  },
+  {
+   "name": "Montserrat",
+   "family": "Montserrat",
+   "file": "Montserrat_wght_.ttf"
+  },
+  {
+   "name": "Oswald",
+   "family": "Oswald",
+   "file": "Oswald_wght_.ttf"
+  },
+  {
+   "name": "Anton",
+   "family": "Anton",
+   "file": "Anton-Regular.ttf"
+  },
+  {
+   "name": "Bebas Neue",
+   "family": "Bebas Neue",
+   "file": "BebasNeue-Regular.ttf"
+  },
+  {
+   "name": "Bangers",
+   "family": "Bangers",
+   "file": "Bangers-Regular.ttf"
+  },
+  {
+   "name": "Permanent Marker",
+   "family": "Permanent Marker",
+   "file": "PermanentMarker-Regular.ttf"
+  },
+  {
+   "name": "Pacifico",
+   "family": "Pacifico",
+   "file": "Pacifico-Regular.ttf"
+  },
+  {
+   "name": "Playfair Display",
+   "family": "Playfair Display",
+   "file": "PlayfairDisplay_wght_.ttf"
+  },
+  {
+   "name": "Roboto",
+   "family": "Roboto",
+   "file": "Roboto_wdth_wght_.ttf"
+  },
+  {
+   "name": "Open Sans",
+   "family": "Open Sans",
+   "file": "OpenSans_wdth_wght_.ttf"
+  },
+  {
+   "name": "Lato",
+   "family": "Lato",
+   "file": "Lato-Regular.ttf"
+  },
+  {
+   "name": "Raleway",
+   "family": "Raleway",
+   "file": "Raleway_wght_.ttf"
+  },
+  {
+   "name": "Nunito",
+   "family": "Nunito",
+   "file": "Nunito_wght_.ttf"
+  },
+  {
+   "name": "Rubik",
+   "family": "Rubik",
+   "file": "Rubik_wght_.ttf"
+  },
+  {
+   "name": "Lobster",
+   "family": "Lobster",
+   "file": "Lobster-Regular.ttf"
+  },
+  {
+   "name": "Archivo Black",
+   "family": "Archivo Black",
+   "file": "ArchivoBlack-Regular.ttf"
+  },
+  {
+   "name": "Dancing Script",
+   "family": "Dancing Script",
+   "file": "DancingScript_wght_.ttf"
+  },
+  {
+   "name": "Fredoka",
+   "family": "Fredoka",
+   "file": "Fredoka_wdth_wght_.ttf"
+  },
+  {
+   "name": "Barlow Semi Condensed Black Italic",
+   "family": "Barlow Semi Condensed Black Italic",
+   "file": "BarlowSemiCondensedBlackItalic.ttf"
+  },
+  {
+   "name": "Just Another Hand",
+   "family": "Just Another Hand",
+   "file": "JustAnotherHand.ttf"
+  },
+  {
+   "name": "Fredoka Bold",
+   "family": "Fredoka Bold",
+   "file": "FredokaBold.ttf"
+  },
+  {
+   "name": "Kaushan Script",
+   "family": "Kaushan Script",
+   "file": "KaushanScript.ttf"
+  },
+  {
+   "name": "Marcellus",
+   "family": "Marcellus",
+   "file": "Marcellus.ttf"
+  },
+  {
+   "name": "Yellowtail",
+   "family": "Yellowtail",
+   "file": "Yellowtail.ttf"
+  }
+ ],
+ "Cyrillic": [
+  {
+   "name": "Roboto",
+   "family": "Roboto",
+   "file": "Roboto_wdth_wght_.ttf"
+  },
+  {
+   "name": "Open Sans",
+   "family": "Open Sans",
+   "file": "OpenSans_wdth_wght_.ttf"
+  },
+  {
+   "name": "Montserrat",
+   "family": "Montserrat",
+   "file": "Montserrat_wght_.ttf"
+  },
+  {
+   "name": "Oswald",
+   "family": "Oswald",
+   "file": "Oswald_wght_.ttf"
+  },
+  {
+   "name": "Rubik",
+   "family": "Rubik",
+   "file": "Rubik_wght_.ttf"
+  },
+  {
+   "name": "PT Sans",
+   "family": "PT Sans",
+   "file": "PT_Sans-Web-Regular.ttf"
+  },
+  {
+   "name": "Noto Sans",
+   "family": "Noto Sans",
+   "file": "NotoSans_wdth_wght_.ttf"
+  },
+  {
+   "name": "Ubuntu",
+   "family": "Ubuntu",
+   "file": "Ubuntu-Regular.ttf"
+  },
+  {
+   "name": "Exo 2",
+   "family": "Exo 2",
+   "file": "Exo2_wght_.ttf"
+  },
+  {
+   "name": "Lobster",
+   "family": "Lobster",
+   "file": "Lobster-Regular.ttf"
+  },
+  {
+   "name": "Comfortaa",
+   "family": "Comfortaa",
+   "file": "Comfortaa_wght_.ttf"
+  },
+  {
+   "name": "Playfair Display",
+   "family": "Playfair Display",
+   "file": "PlayfairDisplay_wght_.ttf"
+  },
+  {
+   "name": "Russo One",
+   "family": "Russo One",
+   "file": "RussoOne-Regular.ttf"
+  },
+  {
+   "name": "Fira Sans",
+   "family": "Fira Sans",
+   "file": "FiraSans-Regular.ttf"
+  },
+  {
+   "name": "Source Sans 3",
+   "family": "Source Sans 3",
+   "file": "SourceSans3_wght_.ttf"
+  },
+  {
+   "name": "Merriweather",
+   "family": "Merriweather",
+   "file": "Merriweather_opsz_wdth_wght_.ttf"
+  },
+  {
+   "name": "Philosopher",
+   "family": "Philosopher",
+   "file": "Philosopher-Regular.ttf"
+  },
+  {
+   "name": "Pacifico",
+   "family": "Pacifico",
+   "file": "Pacifico-Regular.ttf"
+  },
+  {
+   "name": "Marck Script",
+   "family": "Marck Script",
+   "file": "MarckScript-Regular.ttf"
+  }
+ ],
+ "Greek": [
+  {
+   "name": "Roboto",
+   "family": "Roboto",
+   "file": "Roboto_wdth_wght_.ttf"
+  },
+  {
+   "name": "Open Sans",
+   "family": "Open Sans",
+   "file": "OpenSans_wdth_wght_.ttf"
+  },
+  {
+   "name": "Noto Sans",
+   "family": "Noto Sans",
+   "file": "NotoSans_wdth_wght_.ttf"
+  },
+  {
+   "name": "Noto Serif",
+   "family": "Noto Serif",
+   "file": "NotoSerif_wdth_wght_.ttf"
+  },
+  {
+   "name": "Comfortaa",
+   "family": "Comfortaa",
+   "file": "Comfortaa_wght_.ttf"
+  },
+  {
+   "name": "Fira Sans",
+   "family": "Fira Sans",
+   "file": "FiraSans-Regular.ttf"
+  },
+  {
+   "name": "Source Sans 3",
+   "family": "Source Sans 3",
+   "file": "SourceSans3_wght_.ttf"
+  },
+  {
+   "name": "Inter",
+   "family": "Inter",
+   "file": "Inter_opsz_wght_.ttf"
+  },
+  {
+   "name": "Lato",
+   "family": "Lato",
+   "file": "Lato-Regular.ttf"
+  },
+  {
+   "name": "Jura",
+   "family": "Jura",
+   "file": "Jura_wght_.ttf"
+  },
+  {
+   "name": "Literata",
+   "family": "Literata",
+   "file": "Literata_opsz_wght_.ttf"
+  },
+  {
+   "name": "Cardo",
+   "family": "Cardo",
+   "file": "Cardo-Regular.ttf"
+  },
+  {
+   "name": "GFS Didot",
+   "family": "GFS Didot",
+   "file": "GFSDidot-Regular.ttf"
+  },
+  {
+   "name": "Alegreya Sans",
+   "family": "Alegreya Sans",
+   "file": "AlegreyaSans-Regular.ttf"
+  },
+  {
+   "name": "Commissioner",
+   "family": "Commissioner",
+   "file": "Commissioner_FLAR_VOLM_slnt_wght_.ttf"
+  },
+  {
+   "name": "Gothic A1",
+   "family": "Gothic A1",
+   "file": "GothicA1-Regular.ttf"
+  }
+ ],
+ "Arabic": [
+  {
+   "name": "Noto Sans Arabic",
+   "family": "Noto Sans Arabic",
+   "file": "NotoSansArabic_wdth_wght_.ttf"
+  },
+  {
+   "name": "Noto Naskh Arabic",
+   "family": "Noto Naskh Arabic",
+   "file": "NotoNaskhArabic_wght_.ttf"
+  },
+  {
+   "name": "Cairo",
+   "family": "Cairo",
+   "file": "Cairo_slnt_wght_.ttf"
+  },
+  {
+   "name": "Tajawal",
+   "family": "Tajawal",
+   "file": "Tajawal-Regular.ttf"
+  },
+  {
+   "name": "Almarai",
+   "family": "Almarai",
+   "file": "Almarai-Regular.ttf"
+  },
+  {
+   "name": "Amiri",
+   "family": "Amiri",
+   "file": "Amiri-Regular.ttf"
+  },
+  {
+   "name": "Harmattan",
+   "family": "Harmattan",
+   "file": "Harmattan-Regular.ttf"
+  },
+  {
+   "name": "Lateef",
+   "family": "Lateef",
+   "file": "Lateef-Regular.ttf"
+  },
+  {
+   "name": "Scheherazade New",
+   "family": "Scheherazade New",
+   "file": "ScheherazadeNew-Regular.ttf"
+  },
+  {
+   "name": "Reem Kufi",
+   "family": "Reem Kufi",
+   "file": "ReemKufi_wght_.ttf"
+  },
+  {
+   "name": "El Messiri",
+   "family": "El Messiri",
+   "file": "ElMessiri_wght_.ttf"
+  },
+  {
+   "name": "Lalezar",
+   "family": "Lalezar",
+   "file": "Lalezar-Regular.ttf"
+  },
+  {
+   "name": "Mada",
+   "family": "Mada",
+   "file": "Mada_wght_.ttf"
+  },
+  {
+   "name": "Changa",
+   "family": "Changa",
+   "file": "Changa_wght_.ttf"
+  },
+  {
+   "name": "Markazi Text",
+   "family": "Markazi Text",
+   "file": "MarkaziText_wght_.ttf"
+  },
+  {
+   "name": "Rakkas",
+   "family": "Rakkas",
+   "file": "Rakkas-Regular.ttf"
+  },
+  {
+   "name": "Noto Kufi Arabic",
+   "family": "Noto Kufi Arabic",
+   "file": "NotoKufiArabic_wght_.ttf"
+  },
+  {
+   "name": "IBM Plex Sans Arabic",
+   "family": "IBM Plex Sans Arabic",
+   "file": "IBMPlexSansArabic-Regular.ttf"
+  },
+  {
+   "name": "Readex Pro",
+   "family": "Readex Pro",
+   "file": "ReadexPro_HEXP_wght_.ttf"
+  },
+  {
+   "name": "Noto Nastaliq Urdu",
+   "family": "Noto Nastaliq Urdu",
+   "file": "NotoNastaliqUrdu_wght_.ttf"
+  }
+ ],
+ "Hebrew": [
+  {
+   "name": "Alef",
+   "family": "Alef",
+   "file": "Alef-Regular.ttf"
+  },
+  {
+   "name": "Amatic SC",
+   "family": "Amatic SC",
+   "file": "AmaticSC-Regular.ttf"
+  },
+  {
+   "name": "Arimo",
+   "family": "Arimo",
+   "file": "Arimo_wght_.ttf"
+  },
+  {
+   "name": "Assistant",
+   "family": "Assistant",
+   "file": "Assistant_wght_.ttf"
+  },
+  {
+   "name": "Bellefair",
+   "family": "Bellefair",
+   "file": "Bellefair-Regular.ttf"
+  },
+  {
+   "name": "Bona Nova",
+   "family": "Bona Nova",
+   "file": "BonaNova-Regular.ttf"
+  },
+  {
+   "name": "Bona Nova SC",
+   "family": "Bona Nova SC",
+   "file": "BonaNovaSC-Regular.ttf"
+  },
+  {
+   "name": "Cardo",
+   "family": "Cardo",
+   "file": "Cardo-Regular.ttf"
+  },
+  {
+   "name": "Cascadia Code",
+   "family": "Cascadia Code",
+   "file": "CascadiaCode_wght_.ttf"
+  },
+  {
+   "name": "Cousine",
+   "family": "Cousine",
+   "file": "Cousine-Regular.ttf"
+  },
+  {
+   "name": "David Libre",
+   "family": "David Libre",
+   "file": "DavidLibre-Regular.ttf"
+  },
+  {
+   "name": "Frank Ruhl Libre",
+   "family": "Frank Ruhl Libre",
+   "file": "FrankRuhlLibre_wght_.ttf"
+  },
+  {
+   "name": "Fredoka",
+   "family": "Fredoka",
+   "file": "Fredoka_wdth_wght_.ttf"
+  },
+  {
+   "name": "Gveret Levin",
+   "family": "Gveret Levin",
+   "file": "GveretLevin-Regular.ttf"
+  },
+  {
+   "name": "Heebo",
+   "family": "Heebo",
+   "file": "Heebo_wght_.ttf"
+  },
+  {
+   "name": "IBM Plex Sans Hebrew",
+   "family": "IBM Plex Sans Hebrew",
+   "file": "IBMPlexSansHebrew-Regular.ttf"
+  },
+  {
+   "name": "Karantina",
+   "family": "Karantina",
+   "file": "Karantina-Regular.ttf"
+  },
+  {
+   "name": "Libertinus Serif",
+   "family": "Libertinus Serif",
+   "file": "LibertinusSerif-Regular.ttf"
+  },
+  {
+   "name": "Lunasima",
+   "family": "Lunasima",
+   "file": "Lunasima-Regular.ttf"
+  },
+  {
+   "name": "M PLUS 1p",
+   "family": "M PLUS 1p",
+   "file": "MPLUS1p-Regular.ttf"
+  }
+ ],
+ "Devanagari": [
+  {
+   "name": "Noto Sans Devanagari",
+   "family": "Noto Sans Devanagari",
+   "file": "NotoSansDevanagari-Regular.ttf"
+  },
+  {
+   "name": "Akshar",
+   "family": "Akshar",
+   "file": "Akshar_CTRS_wght_.ttf"
+  },
+  {
+   "name": "Alkatra",
+   "family": "Alkatra",
+   "file": "Alkatra_wght_.ttf"
+  },
+  {
+   "name": "Amiko",
+   "family": "Amiko",
+   "file": "Amiko-Regular.ttf"
+  },
+  {
+   "name": "Amita",
+   "family": "Amita",
+   "file": "Amita-Regular.ttf"
+  },
+  {
+   "name": "Anek Devanagari",
+   "family": "Anek Devanagari",
+   "file": "AnekDevanagari_wdth_wght_.ttf"
+  },
+  {
+   "name": "Annapurna SIL",
+   "family": "Annapurna SIL",
+   "file": "AnnapurnaSIL-Regular.ttf"
+  },
+  {
+   "name": "Arya",
+   "family": "Arya",
+   "file": "Arya-Regular.ttf"
+  },
+  {
+   "name": "Asar",
+   "family": "Asar",
+   "file": "Asar-Regular.ttf"
+  },
+  {
+   "name": "Bakbak One",
+   "family": "Bakbak One",
+   "file": "BakbakOne-Regular.ttf"
+  },
+  {
+   "name": "Baloo 2",
+   "family": "Baloo 2",
+   "file": "Baloo2_wght_.ttf"
+  },
+  {
+   "name": "Bhavuka",
+   "family": "Bhavuka",
+   "file": "Bhavuka-Regular.ttf"
+  },
+  {
+   "name": "Biryani",
+   "family": "Biryani",
+   "file": "Biryani-Regular.ttf"
+  },
+  {
+   "name": "Cambay",
+   "family": "Cambay",
+   "file": "Cambay-Regular.ttf"
+  },
+  {
+   "name": "Dekko",
+   "family": "Dekko",
+   "file": "Dekko-Regular.ttf"
+  },
+  {
+   "name": "Eczar",
+   "family": "Eczar",
+   "file": "Eczar_wght_.ttf"
+  },
+  {
+   "name": "Ek Mukta",
+   "family": "Ek Mukta",
+   "file": "EkMukta-Regular.ttf"
+  },
+  {
+   "name": "Gajraj One",
+   "family": "Gajraj One",
+   "file": "GajrajOne-Regular.ttf"
+  },
+  {
+   "name": "Glegoo",
+   "family": "Glegoo",
+   "file": "Glegoo-Regular.ttf"
+  },
+  {
+   "name": "Gotu",
+   "family": "Gotu",
+   "file": "Gotu-Regular.ttf"
+  },
+  {
+   "name": "Halant",
+   "family": "Halant",
+   "file": "Halant-Regular.ttf"
+  }
+ ],
+ "Bengali": [
+  {
+   "name": "Noto Sans Bengali",
+   "family": "Noto Sans Bengali",
+   "file": "NotoSansBengali_wdth_wght_.ttf"
+  },
+  {
+   "name": "Alkatra",
+   "family": "Alkatra",
+   "file": "Alkatra_wght_.ttf"
+  },
+  {
+   "name": "Anek Bangla",
+   "family": "Anek Bangla",
+   "file": "AnekBangla_wdth_wght_.ttf"
+  },
+  {
+   "name": "Atma",
+   "family": "Atma",
+   "file": "Atma-Regular.ttf"
+  },
+  {
+   "name": "Baloo Da 2",
+   "family": "Baloo Da 2",
+   "file": "BalooDa2_wght_.ttf"
+  },
+  {
+   "name": "Galada",
+   "family": "Galada",
+   "file": "Galada-Regular.ttf"
+  },
+  {
+   "name": "Hind Siliguri",
+   "family": "Hind Siliguri",
+   "file": "HindSiliguri-Regular.ttf"
+  },
+  {
+   "name": "Mina",
+   "family": "Mina",
+   "file": "Mina-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Bengali",
+   "family": "Noto Serif Bengali",
+   "file": "NotoSerifBengali_wdth_wght_.ttf"
+  },
+  {
+   "name": "Lohit Bengali",
+   "family": "Lohit Bengali",
+   "file": "Lohit-Bengali.ttf"
+  },
+  {
+   "name": "Tiro Bangla",
+   "family": "Tiro Bangla",
+   "file": "TiroBangla-Regular.ttf"
+  }
+ ],
+ "Gurmukhi": [
+  {
+   "name": "Noto Sans Gurmukhi",
+   "family": "Noto Sans Gurmukhi",
+   "file": "NotoSansGurmukhi_wdth_wght_.ttf"
+  },
+  {
+   "name": "Anek Gurmukhi",
+   "family": "Anek Gurmukhi",
+   "file": "AnekGurmukhi_wdth_wght_.ttf"
+  },
+  {
+   "name": "Baloo Paaji 2",
+   "family": "Baloo Paaji 2",
+   "file": "BalooPaaji2_wght_.ttf"
+  },
+  {
+   "name": "Braah One",
+   "family": "Braah One",
+   "file": "BraahOne-Regular.ttf"
+  },
+  {
+   "name": "Hind Jalandhar",
+   "family": "Hind Jalandhar",
+   "file": "HindJalandhar-Regular.ttf"
+  },
+  {
+   "name": "Langar",
+   "family": "Langar",
+   "file": "Langar-Regular.ttf"
+  },
+  {
+   "name": "Mukta Mahee",
+   "family": "Mukta Mahee",
+   "file": "MuktaMahee-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Gurmukhi",
+   "family": "Noto Serif Gurmukhi",
+   "file": "NotoSerifGurmukhi_wght_.ttf"
+  },
+  {
+   "name": "BhuTuka Expanded One",
+   "family": "BhuTuka Expanded One",
+   "file": "BhuTukaExpandedOne-Regular.ttf"
+  },
+  {
+   "name": "Tiro Gurmukhi",
+   "family": "Tiro Gurmukhi",
+   "file": "TiroGurmukhi-Regular.ttf"
+  }
+ ],
+ "Gujarati": [
+  {
+   "name": "Noto Sans Gujarati",
+   "family": "Noto Sans Gujarati",
+   "file": "NotoSansGujarati_wdth_wght_.ttf"
+  },
+  {
+   "name": "Anek Gujarati",
+   "family": "Anek Gujarati",
+   "file": "AnekGujarati_wdth_wght_.ttf"
+  },
+  {
+   "name": "Baloo Bhai 2",
+   "family": "Baloo Bhai 2",
+   "file": "BalooBhai2_wght_.ttf"
+  },
+  {
+   "name": "Farsan",
+   "family": "Farsan",
+   "file": "Farsan-Regular.ttf"
+  },
+  {
+   "name": "Hind Vadodara",
+   "family": "Hind Vadodara",
+   "file": "HindVadodara-Regular.ttf"
+  },
+  {
+   "name": "Kumar One",
+   "family": "Kumar One",
+   "file": "KumarOne-Regular.ttf"
+  },
+  {
+   "name": "Mogra",
+   "family": "Mogra",
+   "file": "Mogra-Regular.ttf"
+  },
+  {
+   "name": "Mukta Vaani",
+   "family": "Mukta Vaani",
+   "file": "MuktaVaani-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Gujarati",
+   "family": "Noto Serif Gujarati",
+   "file": "NotoSerifGujarati_wght_.ttf"
+  },
+  {
+   "name": "Rasa",
+   "family": "Rasa",
+   "file": "Rasa_wght_.ttf"
+  },
+  {
+   "name": "Shrikhand",
+   "family": "Shrikhand",
+   "file": "Shrikhand-Regular.ttf"
+  }
+ ],
+ "Oriya": [
+  {
+   "name": "Noto Sans Oriya",
+   "family": "Noto Sans Oriya",
+   "file": "NotoSansOriya_wdth_wght_.ttf"
+  },
+  {
+   "name": "Alkatra",
+   "family": "Alkatra",
+   "file": "Alkatra_wght_.ttf"
+  },
+  {
+   "name": "Anek Odia",
+   "family": "Anek Odia",
+   "file": "AnekOdia_wdth_wght_.ttf"
+  },
+  {
+   "name": "Baloo Bhaina 2",
+   "family": "Baloo Bhaina 2",
+   "file": "BalooBhaina2_wght_.ttf"
+  },
+  {
+   "name": "Noto Serif Oriya",
+   "family": "Noto Serif Oriya",
+   "file": "NotoSerifOriya_wght_.ttf"
+  }
+ ],
+ "Tamil": [
+  {
+   "name": "Noto Sans Tamil",
+   "family": "Noto Sans Tamil",
+   "file": "NotoSansTamil_wdth_wght_.ttf"
+  },
+  {
+   "name": "Anek Tamil",
+   "family": "Anek Tamil",
+   "file": "AnekTamil_wdth_wght_.ttf"
+  },
+  {
+   "name": "Arima",
+   "family": "Arima",
+   "file": "Arima_wght_.ttf"
+  },
+  {
+   "name": "Baloo Thambi 2",
+   "family": "Baloo Thambi 2",
+   "file": "BalooThambi2_wght_.ttf"
+  },
+  {
+   "name": "Catamaran",
+   "family": "Catamaran",
+   "file": "Catamaran_wght_.ttf"
+  },
+  {
+   "name": "Coiny",
+   "family": "Coiny",
+   "file": "Coiny-Regular.ttf"
+  },
+  {
+   "name": "Hind Madurai",
+   "family": "Hind Madurai",
+   "file": "HindMadurai-Regular.ttf"
+  },
+  {
+   "name": "Kavivanar",
+   "family": "Kavivanar",
+   "file": "Kavivanar-Regular.ttf"
+  },
+  {
+   "name": "Meera Inimai",
+   "family": "Meera Inimai",
+   "file": "MeeraInimai-Regular.ttf"
+  },
+  {
+   "name": "Mukta Malar",
+   "family": "Mukta Malar",
+   "file": "MuktaMalar-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Tamil",
+   "family": "Noto Serif Tamil",
+   "file": "NotoSerifTamil_wdth_wght_.ttf"
+  },
+  {
+   "name": "Pavanam",
+   "family": "Pavanam",
+   "file": "Pavanam-Regular.ttf"
+  },
+  {
+   "name": "Karla Tamil Inclined",
+   "family": "Karla Tamil Inclined",
+   "file": "KarlaTamilInclined-Regular.ttf"
+  },
+  {
+   "name": "Karla Tamil Upright",
+   "family": "Karla Tamil Upright",
+   "file": "KarlaTamilUpright-Regular.ttf"
+  },
+  {
+   "name": "Lohit Tamil",
+   "family": "Lohit Tamil",
+   "file": "Lohit-Tamil.ttf"
+  },
+  {
+   "name": "Oi",
+   "family": "Oi",
+   "file": "Oi-Regular.ttf"
+  },
+  {
+   "name": "Tiro Tamil",
+   "family": "Tiro Tamil",
+   "file": "TiroTamil-Regular.ttf"
+  }
+ ],
+ "Telugu": [
+  {
+   "name": "Noto Sans Telugu",
+   "family": "Noto Sans Telugu",
+   "file": "NotoSansTelugu_wdth_wght_.ttf"
+  },
+  {
+   "name": "Akaya Telivigala",
+   "family": "Akaya Telivigala",
+   "file": "AkayaTelivigala-Regular.ttf"
+  },
+  {
+   "name": "Anek Telugu",
+   "family": "Anek Telugu",
+   "file": "AnekTelugu_wdth_wght_.ttf"
+  },
+  {
+   "name": "Baloo Tammudu 2",
+   "family": "Baloo Tammudu 2",
+   "file": "BalooTammudu2_wght_.ttf"
+  },
+  {
+   "name": "Chathura",
+   "family": "Chathura",
+   "file": "Chathura-Regular.ttf"
+  },
+  {
+   "name": "Dhurjati",
+   "family": "Dhurjati",
+   "file": "Dhurjati-Regular.ttf"
+  },
+  {
+   "name": "Gidugu",
+   "family": "Gidugu",
+   "file": "Gidugu-Regular.ttf"
+  },
+  {
+   "name": "Gurajada",
+   "family": "Gurajada",
+   "file": "Gurajada-Regular.ttf"
+  },
+  {
+   "name": "Hind Guntur",
+   "family": "Hind Guntur",
+   "file": "HindGuntur-Regular.ttf"
+  },
+  {
+   "name": "Lakki Reddy",
+   "family": "Lakki Reddy",
+   "file": "LakkiReddy-Regular.ttf"
+  },
+  {
+   "name": "Mallanna",
+   "family": "Mallanna",
+   "file": "Mallanna-Regular.ttf"
+  },
+  {
+   "name": "Mandali",
+   "family": "Mandali",
+   "file": "Mandali-Regular.ttf"
+  },
+  {
+   "name": "NATS",
+   "family": "NATS",
+   "file": "NATS-Regular.ttf"
+  },
+  {
+   "name": "NTR",
+   "family": "NTR",
+   "file": "NTR-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Telugu",
+   "family": "Noto Serif Telugu",
+   "file": "NotoSerifTelugu_wght_.ttf"
+  },
+  {
+   "name": "Peddana",
+   "family": "Peddana",
+   "file": "Peddana-Regular.ttf"
+  },
+  {
+   "name": "Ponnala",
+   "family": "Ponnala",
+   "file": "Ponnala-Regular.ttf"
+  },
+  {
+   "name": "Ramabhadra",
+   "family": "Ramabhadra",
+   "file": "Ramabhadra-Regular.ttf"
+  },
+  {
+   "name": "Ramaraja",
+   "family": "Ramaraja",
+   "file": "Ramaraja-Regular.ttf"
+  },
+  {
+   "name": "Ravi Prakash",
+   "family": "Ravi Prakash",
+   "file": "RaviPrakash-Regular.ttf"
+  }
+ ],
+ "Kannada": [
+  {
+   "name": "Noto Sans Kannada",
+   "family": "Noto Sans Kannada",
+   "file": "NotoSansKannada_wdth_wght_.ttf"
+  },
+  {
+   "name": "Akaya Kanadaka",
+   "family": "Akaya Kanadaka",
+   "file": "AkayaKanadaka-Regular.ttf"
+  },
+  {
+   "name": "Anek Kannada",
+   "family": "Anek Kannada",
+   "file": "AnekKannada_wdth_wght_.ttf"
+  },
+  {
+   "name": "Baloo Tamma 2",
+   "family": "Baloo Tamma 2",
+   "file": "BalooTamma2_wght_.ttf"
+  },
+  {
+   "name": "Benne",
+   "family": "Benne",
+   "file": "Benne-Regular.ttf"
+  },
+  {
+   "name": "Hind Mysuru",
+   "family": "Hind Mysuru",
+   "file": "HindMysuru-Regular.ttf"
+  },
+  {
+   "name": "Hubballi",
+   "family": "Hubballi",
+   "file": "Hubballi-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Kannada",
+   "family": "Noto Serif Kannada",
+   "file": "NotoSerifKannada_wght_.ttf"
+  },
+  {
+   "name": "Padyakke Expanded One",
+   "family": "Padyakke Expanded One",
+   "file": "PadyakkeExpandedOne-Regular.ttf"
+  },
+  {
+   "name": "Tiro Kannada",
+   "family": "Tiro Kannada",
+   "file": "TiroKannada-Regular.ttf"
+  }
+ ],
+ "Malayalam": [
+  {
+   "name": "Noto Sans Malayalam",
+   "family": "Noto Sans Malayalam",
+   "file": "NotoSansMalayalam_wdth_wght_.ttf"
+  },
+  {
+   "name": "Anek Malayalam",
+   "family": "Anek Malayalam",
+   "file": "AnekMalayalam_wdth_wght_.ttf"
+  },
+  {
+   "name": "Arima",
+   "family": "Arima",
+   "file": "Arima_wght_.ttf"
+  },
+  {
+   "name": "Baloo Chettan 2",
+   "family": "Baloo Chettan 2",
+   "file": "BalooChettan2_wght_.ttf"
+  },
+  {
+   "name": "Chilanka",
+   "family": "Chilanka",
+   "file": "Chilanka-Regular.ttf"
+  },
+  {
+   "name": "Gayathri",
+   "family": "Gayathri",
+   "file": "Gayathri-Regular.ttf"
+  },
+  {
+   "name": "Hind Kochi",
+   "family": "Hind Kochi",
+   "file": "HindKochi-Regular.ttf"
+  },
+  {
+   "name": "Manjari",
+   "family": "Manjari",
+   "file": "Manjari-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Malayalam",
+   "family": "Noto Serif Malayalam",
+   "file": "NotoSerifMalayalam_wght_.ttf"
+  }
+ ],
+ "Sinhala": [
+  {
+   "name": "Noto Sans Sinhala",
+   "family": "Noto Sans Sinhala",
+   "file": "NotoSansSinhala_wdth_wght_.ttf"
+  },
+  {
+   "name": "Abhaya Libre",
+   "family": "Abhaya Libre",
+   "file": "AbhayaLibre-Regular.ttf"
+  },
+  {
+   "name": "Gemunu Libre",
+   "family": "Gemunu Libre",
+   "file": "GemunuLibre_wght_.ttf"
+  },
+  {
+   "name": "Hind Colombo",
+   "family": "Hind Colombo",
+   "file": "HindColombo-Regular.ttf"
+  },
+  {
+   "name": "Maname",
+   "family": "Maname",
+   "file": "Maname-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Sinhala",
+   "family": "Noto Serif Sinhala",
+   "file": "NotoSerifSinhala_wdth_wght_.ttf"
+  },
+  {
+   "name": "Yaldevi",
+   "family": "Yaldevi",
+   "file": "Yaldevi_wght_.ttf"
+  },
+  {
+   "name": "Yaldevi Colombo",
+   "family": "Yaldevi Colombo",
+   "file": "YaldeviColombo-Regular.ttf"
+  },
+  {
+   "name": "Stick No Bills",
+   "family": "Stick No Bills",
+   "file": "StickNoBills_wght_.ttf"
+  }
+ ],
+ "Thai": [
+  {
+   "name": "Noto Sans Thai",
+   "family": "Noto Sans Thai",
+   "file": "NotoSansThai_wdth_wght_.ttf"
+  },
+  {
+   "name": "Anuphan",
+   "family": "Anuphan",
+   "file": "Anuphan_wght_.ttf"
+  },
+  {
+   "name": "Athiti",
+   "family": "Athiti",
+   "file": "Athiti-Regular.ttf"
+  },
+  {
+   "name": "Bai Jamjuree",
+   "family": "Bai Jamjuree",
+   "file": "BaiJamjuree-Regular.ttf"
+  },
+  {
+   "name": "Chakra Petch",
+   "family": "Chakra Petch",
+   "file": "ChakraPetch-Regular.ttf"
+  },
+  {
+   "name": "Charm",
+   "family": "Charm",
+   "file": "Charm-Regular.ttf"
+  },
+  {
+   "name": "Charmonman",
+   "family": "Charmonman",
+   "file": "Charmonman-Regular.ttf"
+  },
+  {
+   "name": "Chonburi",
+   "family": "Chonburi",
+   "file": "Chonburi-Regular.ttf"
+  },
+  {
+   "name": "Fahkwang",
+   "family": "Fahkwang",
+   "file": "Fahkwang-Regular.ttf"
+  },
+  {
+   "name": "IBM Plex Sans Thai",
+   "family": "IBM Plex Sans Thai",
+   "file": "IBMPlexSansThai-Regular.ttf"
+  },
+  {
+   "name": "Itim",
+   "family": "Itim",
+   "file": "Itim-Regular.ttf"
+  },
+  {
+   "name": "K2D",
+   "family": "K2D",
+   "file": "K2D-Regular.ttf"
+  },
+  {
+   "name": "Kanit",
+   "family": "Kanit",
+   "file": "Kanit-Regular.ttf"
+  },
+  {
+   "name": "KoHo",
+   "family": "KoHo",
+   "file": "KoHo-Regular.ttf"
+  },
+  {
+   "name": "Kodchasan",
+   "family": "Kodchasan",
+   "file": "Kodchasan-Regular.ttf"
+  },
+  {
+   "name": "Krub",
+   "family": "Krub",
+   "file": "Krub-Regular.ttf"
+  },
+  {
+   "name": "Maitree",
+   "family": "Maitree",
+   "file": "Maitree-Regular.ttf"
+  },
+  {
+   "name": "Mali",
+   "family": "Mali",
+   "file": "Mali-Regular.ttf"
+  },
+  {
+   "name": "Mitr",
+   "family": "Mitr",
+   "file": "Mitr-Regular.ttf"
+  },
+  {
+   "name": "Niramit",
+   "family": "Niramit",
+   "file": "Niramit-Regular.ttf"
+  }
+ ],
+ "Lao": [
+  {
+   "name": "Noto Sans Lao",
+   "family": "Noto Sans Lao",
+   "file": "NotoSansLao_wdth_wght_.ttf"
+  },
+  {
+   "name": "Dhyana",
+   "family": "Dhyana",
+   "file": "Dhyana-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Lao",
+   "family": "Noto Serif Lao",
+   "file": "NotoSerifLao_wdth_wght_.ttf"
+  },
+  {
+   "name": "Phetsarath",
+   "family": "Phetsarath",
+   "file": "Phetsarath-Regular.ttf"
+  }
+ ],
+ "Khmer": [
+  {
+   "name": "Angkor",
+   "family": "Angkor",
+   "file": "Angkor-Regular.ttf"
+  },
+  {
+   "name": "Battambang",
+   "family": "Battambang",
+   "file": "Battambang-Regular.ttf"
+  },
+  {
+   "name": "Bayon",
+   "family": "Bayon",
+   "file": "Bayon-Regular.ttf"
+  },
+  {
+   "name": "Bokor",
+   "family": "Bokor",
+   "file": "Bokor-Regular.ttf"
+  },
+  {
+   "name": "Chenla",
+   "family": "Chenla",
+   "file": "Chenla.ttf"
+  },
+  {
+   "name": "Content",
+   "family": "Content",
+   "file": "Content-Regular.ttf"
+  },
+  {
+   "name": "Dangrek",
+   "family": "Dangrek",
+   "file": "Dangrek-Regular.ttf"
+  },
+  {
+   "name": "Fasthand",
+   "family": "Fasthand",
+   "file": "Fasthand-Regular.ttf"
+  },
+  {
+   "name": "Freehand",
+   "family": "Freehand",
+   "file": "Freehand-Regular.ttf"
+  },
+  {
+   "name": "Hanuman",
+   "family": "Hanuman",
+   "file": "Hanuman_wght_.ttf"
+  },
+  {
+   "name": "Kantumruy Pro",
+   "family": "Kantumruy Pro",
+   "file": "KantumruyPro_wght_.ttf"
+  },
+  {
+   "name": "Kdam Thmor Pro",
+   "family": "Kdam Thmor Pro",
+   "file": "KdamThmorPro-Regular.ttf"
+  },
+  {
+   "name": "Khmer",
+   "family": "Khmer",
+   "file": "Khmer.ttf"
+  },
+  {
+   "name": "Koh Santepheap",
+   "family": "Koh Santepheap",
+   "file": "KohSantepheap-Regular.ttf"
+  },
+  {
+   "name": "Konkhmer Sleokchher",
+   "family": "Konkhmer Sleokchher",
+   "file": "KonkhmerSleokchher-Regular.ttf"
+  },
+  {
+   "name": "Koulen",
+   "family": "Koulen",
+   "file": "Koulen-Regular.ttf"
+  },
+  {
+   "name": "Metal",
+   "family": "Metal",
+   "file": "Metal-Regular.ttf"
+  },
+  {
+   "name": "Moul",
+   "family": "Moul",
+   "file": "Moul-Regular.ttf"
+  },
+  {
+   "name": "Moulpali",
+   "family": "Moulpali",
+   "file": "Moulpali-Regular.ttf"
+  },
+  {
+   "name": "Nokora",
+   "family": "Nokora",
+   "file": "Nokora_wght_.ttf"
+  }
+ ],
+ "Myanmar": [
+  {
+   "name": "Noto Sans Myanmar",
+   "family": "Noto Sans Myanmar",
+   "file": "NotoSansMyanmar_wdth_wght_.ttf"
+  },
+  {
+   "name": "Noto Serif Myanmar",
+   "family": "Noto Serif Myanmar",
+   "file": "NotoSerifMyanmar-Regular.ttf"
+  },
+  {
+   "name": "Padauk",
+   "family": "Padauk",
+   "file": "Padauk-Regular.ttf"
+  },
+  {
+   "name": "Yinmar",
+   "family": "Yinmar",
+   "file": "Yinmar-Regular.ttf"
+  }
+ ],
+ "Tibetan": [
+  {
+   "name": "Jomolhari",
+   "family": "Jomolhari",
+   "file": "Jomolhari-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Tibetan",
+   "family": "Noto Serif Tibetan",
+   "file": "NotoSerifTibetan_wght_.ttf"
+  },
+  {
+   "name": "Uchen",
+   "family": "Uchen",
+   "file": "Uchen-Regular.ttf"
+  }
+ ],
+ "Georgian": [
+  {
+   "name": "Noto Sans Georgian",
+   "family": "Noto Sans Georgian",
+   "file": "NotoSansGeorgian_wdth_wght_.ttf"
+  },
+  {
+   "name": "Noto Serif Georgian",
+   "family": "Noto Serif Georgian",
+   "file": "NotoSerifGeorgian_wdth_wght_.ttf"
+  }
+ ],
+ "Armenian": [
+  {
+   "name": "Noto Sans Armenian",
+   "family": "Noto Sans Armenian",
+   "file": "NotoSansArmenian_wdth_wght_.ttf"
+  },
+  {
+   "name": "Iosevka Charon",
+   "family": "Iosevka Charon",
+   "file": "IosevkaCharon-Regular.ttf"
+  },
+  {
+   "name": "Noto Serif Armenian",
+   "family": "Noto Serif Armenian",
+   "file": "NotoSerifArmenian_wdth_wght_.ttf"
+  },
+  {
+   "name": "Handjet",
+   "family": "Handjet",
+   "file": "Handjet_ELGR_ELSH_wght_.ttf"
+  },
+  {
+   "name": "Tiny5",
+   "family": "Tiny5",
+   "file": "Tiny5_BLED_JITT_ROND_wdth_wght_.ttf"
+  },
+  {
+   "name": "Tiny5 Duo",
+   "family": "Tiny5 Duo",
+   "file": "Tiny5Duo_BLED_JITT_ROND_wdth_wght_.ttf"
+  }
+ ],
+ "Ethiopic": [
+  {
+   "name": "Noto Sans Ethiopic",
+   "family": "Noto Sans Ethiopic",
+   "file": "NotoSansEthiopic_wdth_wght_.ttf"
+  },
+  {
+   "name": "Abyssinica SIL",
+   "family": "Abyssinica SIL",
+   "file": "AbyssinicaSIL-Regular.ttf"
+  },
+  {
+   "name": "Agbalumo",
+   "family": "Agbalumo",
+   "file": "Agbalumo-Regular.ttf"
+  },
+  {
+   "name": "Menbere",
+   "family": "Menbere",
+   "file": "Menbere_wght_.ttf"
+  },
+  {
+   "name": "Noto Serif Ethiopic",
+   "family": "Noto Serif Ethiopic",
+   "file": "NotoSerifEthiopic_wdth_wght_.ttf"
+  }
+ ],
+ "Korean": [
+  {
+   "name": "Noto Sans KR",
+   "family": "Noto Sans KR",
+   "file": "NotoSansKR_wght_.ttf"
+  },
+  {
+   "name": "Nanum Gothic",
+   "family": "NanumGothic",
+   "file": "NanumGothic-Regular.ttf"
+  },
+  {
+   "name": "Nanum Myeongjo",
+   "family": "NanumMyeongjo",
+   "file": "NanumMyeongjo-Regular.ttf"
+  },
+  {
+   "name": "Gothic A1",
+   "family": "Gothic A1",
+   "file": "GothicA1-Regular.ttf"
+  },
+  {
+   "name": "IBM Plex Sans KR",
+   "family": "IBM Plex Sans KR",
+   "file": "IBMPlexSansKR-Regular.ttf"
+  },
+  {
+   "name": "Do Hyeon",
+   "family": "Do Hyeon",
+   "file": "DoHyeon-Regular.ttf"
+  },
+  {
+   "name": "Jua",
+   "family": "Jua",
+   "file": "Jua-Regular.ttf"
+  },
+  {
+   "name": "Black Han Sans",
+   "family": "Black Han Sans",
+   "file": "BlackHanSans-Regular.ttf"
+  },
+  {
+   "name": "Gowun Dodum",
+   "family": "Gowun Dodum",
+   "file": "GowunDodum-Regular.ttf"
+  }
+ ],
+ "Japanese": [
+  {
+   "name": "Noto Sans JP",
+   "family": "Noto Sans JP",
+   "file": "NotoSansJP_wght_.ttf"
+  },
+  {
+   "name": "M PLUS 1p",
+   "family": "M PLUS 1p",
+   "file": "MPLUS1p-Regular.ttf"
+  },
+  {
+   "name": "M PLUS Rounded 1c",
+   "family": "Rounded Mplus 1c",
+   "file": "MPLUSRounded1c-Regular.ttf"
+  },
+  {
+   "name": "Zen Maru Gothic",
+   "family": "Zen Maru Gothic",
+   "file": "ZenMaruGothic-Regular.ttf"
+  },
+  {
+   "name": "Kosugi Maru",
+   "family": "Kosugi Maru",
+   "file": "KosugiMaru-Regular.ttf"
+  },
+  {
+   "name": "Sawarabi Gothic",
+   "family": "Sawarabi Gothic",
+   "file": "SawarabiGothic-Regular.ttf"
+  },
+  {
+   "name": "Sawarabi Mincho",
+   "family": "Sawarabi Mincho",
+   "file": "SawarabiMincho-Regular.ttf"
+  },
+  {
+   "name": "Shippori Mincho",
+   "family": "Shippori Mincho",
+   "file": "ShipporiMincho-Regular.ttf"
+  },
+  {
+   "name": "Zen Kaku Gothic New",
+   "family": "Zen Kaku Gothic New",
+   "file": "ZenKakuGothicNew-Regular.ttf"
+  }
+ ],
+ "ChineseSimplified": [
+  {
+   "name": "Noto Sans SC",
+   "family": "Noto Sans SC",
+   "file": "NotoSansSC_wght_.ttf"
+  },
+  {
+   "name": "Ma Shan Zheng",
+   "family": "Ma Shan Zheng",
+   "file": "MaShanZheng-Regular.ttf"
+  },
+  {
+   "name": "ZCOOL KuaiLe",
+   "family": "ZCOOL KuaiLe",
+   "file": "ZCOOLKuaiLe-Regular.ttf"
+  },
+  {
+   "name": "ZCOOL XiaoWei",
+   "family": "站酷小薇体",
+   "file": "ZCOOLXiaoWei-Regular.ttf"
+  },
+  {
+   "name": "ZCOOL QingKe HuangYou",
+   "family": "ZCOOL QingKe HuangYou",
+   "file": "ZCOOLQingKeHuangYou-Regular.ttf"
+  },
+  {
+   "name": "Long Cang",
+   "family": "Long Cang",
+   "file": "LongCang-Regular.ttf"
+  },
+  {
+   "name": "Liu Jian Mao Cao",
+   "family": "Liu Jian Mao Cao",
+   "file": "LiuJianMaoCao-Regular.ttf"
+  },
+  {
+   "name": "Zhi Mang Xing",
+   "family": "Zhi Mang Xing",
+   "file": "ZhiMangXing-Regular.ttf"
+  }
+ ],
+ "ChineseTraditional": [
+  {
+   "name": "Noto Sans TC",
+   "family": "Noto Sans TC",
+   "file": "NotoSansTC_wght_.ttf"
+  },
+  {
+   "name": "Iansui",
+   "family": "Iansui",
+   "file": "Iansui-Regular.ttf"
+  },
+  {
+   "name": "Huninn",
+   "family": "Huninn",
+   "file": "Huninn-Regular.ttf"
+  },
+  {
+   "name": "LXGW Marker Gothic",
+   "family": "LXGW Marker Gothic",
+   "file": "LXGWMarkerGothic-Regular.ttf"
+  }
+ ]
+}

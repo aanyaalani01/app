@@ -1,0 +1,21 @@
+{
+  "_comment": "Add one entry per model. The server reads this file and uses whichever model is marked active. Keys never reach the browser/UI. Never commit this file to git.",
+  "models": [
+    {
+      "display_name": "cyankiwi/Qwen3.5-9B-AWQ-4bit",
+      "base_url": "https://reunion-scuff-absolute.ngrok-free.dev/v1/chat/completions",
+      "model_id": "cyankiwi/Qwen3.5-9B-AWQ-4bit",
+      "api_key": "sk-f05071ecaeffd7e7beca050a00cdd83a34a36d5e6548068d",
+      "max_context_tokens": 28000
+    },
+    {
+      "display_name": "aya-expanse-8b",
+      "base_url": "https://PASTE-YOUR-COLAB-NGROK-URL-HERE/v1/chat/completions",
+      "model_id": "aya-expanse-8b",
+      "api_key": "aya-secret",
+      "max_context_tokens": 8000
+    }
+  ],
+  "active_model": "cyankiwi/Qwen3.5-9B-AWQ-4bit",
+  "translation_model": "cyankiwi/Qwen3.5-9B-AWQ-4bit"
+}
